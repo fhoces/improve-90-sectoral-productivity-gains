@@ -1,0 +1,11 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*/
+# written by code/01_exposure.py for every variant; only the two the results rest on are kept
+improved/out/exposure_detail_*.csv
+improved/out/exposure_sector_*.csv
+!improved/out/exposure_detail_2022_W1g.csv
+!improved/out/exposure_detail_2023_W1.csv
+!improved/out/exposure_sector_2022_W1g.csv
+!improved/out/exposure_sector_2023_W1.csv

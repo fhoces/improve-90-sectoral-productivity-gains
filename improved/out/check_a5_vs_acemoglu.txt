@@ -1,0 +1,2 @@
+A5 against Acemoglu occupation automation, task mean by SOC: 798 occupations, exact share 0.9211, max abs diff 0.041971
+A5 against Acemoglu occupation automation, O*NET mean then SOC: 798 occupations, exact share 1.0000, max abs diff 0.000000

@@ -1,0 +1,2 @@
+BTOS Information (51) 18.14 percent (paper 18; within 1.5 points: PASS); Transportation (48) 1.44 (paper 1.5; within 1 point: PASS)
+reading H: OLS share = -0.0888 + 0.4259 x exposure over 17 sectors; imputed agriculture 0.0000, utilities 0.0403; bounds 0.0144 to 0.1814; value-added-weighted mean share 0.0607

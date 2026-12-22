@@ -1,0 +1,32 @@
+occupations W1: 798 SOC codes; simple means b 0.286 g 0.436 a1 0.307 a2 0.008 a3 0.210 a5 0.159
+occupations W1g: 798 SOC codes; simple means b 0.326 g 0.514 a1 0.307 a2 0.008 a3 0.210 a5 0.159
+occupations W2: 798 SOC codes; simple means b 0.286 g 0.436 a1 0.309 a2 0.007 a3 0.212 a5 0.161
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+  unparsed NAICS token 'n.a.'
+BEA detail industries: 547; with 2017 VAPRO 402; with NAICS codes 390
+OEWS 2019 W1: nat4d: wage bill matched to an exposure 0.873; nat3d: wage bill matched to an exposure 0.872; natsector: wage bill matched to an exposure 0.872; detail industries by source {'nat4d': 361, 'nat3d': 17, 'nat4d, 2022 code': 0, 'nat3d, 2022 code': 0, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2019 W1g: nat4d: wage bill matched to an exposure 0.873; nat3d: wage bill matched to an exposure 0.872; natsector: wage bill matched to an exposure 0.872; detail industries by source {'nat4d': 361, 'nat3d': 17, 'nat4d, 2022 code': 0, 'nat3d, 2022 code': 0, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2019 W2: nat4d: wage bill matched to an exposure 0.873; nat3d: wage bill matched to an exposure 0.872; natsector: wage bill matched to an exposure 0.872; detail industries by source {'nat4d': 361, 'nat3d': 17, 'nat4d, 2022 code': 0, 'nat3d, 2022 code': 0, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2021 W1: nat4d: wage bill matched to an exposure 0.950; nat3d: wage bill matched to an exposure 0.951; natsector: wage bill matched to an exposure 0.950; detail industries by source {'nat4d': 361, 'nat3d': 17, 'nat4d, 2022 code': 0, 'nat3d, 2022 code': 0, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2021 W1g: nat4d: wage bill matched to an exposure 0.950; nat3d: wage bill matched to an exposure 0.951; natsector: wage bill matched to an exposure 0.950; detail industries by source {'nat4d': 361, 'nat3d': 17, 'nat4d, 2022 code': 0, 'nat3d, 2022 code': 0, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2021 W2: nat4d: wage bill matched to an exposure 0.950; nat3d: wage bill matched to an exposure 0.951; natsector: wage bill matched to an exposure 0.950; detail industries by source {'nat4d': 361, 'nat3d': 17, 'nat4d, 2022 code': 0, 'nat3d, 2022 code': 0, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2022 W1: nat4d: wage bill matched to an exposure 0.948; nat3d: wage bill matched to an exposure 0.948; natsector: wage bill matched to an exposure 0.948; detail industries by source {'nat4d': 346, 'nat3d': 19, 'nat4d, 2022 code': 12, 'nat3d, 2022 code': 1, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2022 W1g: nat4d: wage bill matched to an exposure 0.948; nat3d: wage bill matched to an exposure 0.948; natsector: wage bill matched to an exposure 0.948; detail industries by source {'nat4d': 346, 'nat3d': 19, 'nat4d, 2022 code': 12, 'nat3d, 2022 code': 1, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2022 W2: nat4d: wage bill matched to an exposure 0.948; nat3d: wage bill matched to an exposure 0.948; natsector: wage bill matched to an exposure 0.948; detail industries by source {'nat4d': 346, 'nat3d': 19, 'nat4d, 2022 code': 12, 'nat3d, 2022 code': 1, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2023 W1: nat4d: wage bill matched to an exposure 0.948; nat3d: wage bill matched to an exposure 0.948; natsector: wage bill matched to an exposure 0.948; detail industries by source {'nat4d': 346, 'nat3d': 19, 'nat4d, 2022 code': 12, 'nat3d, 2022 code': 1, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2023 W1g: nat4d: wage bill matched to an exposure 0.948; nat3d: wage bill matched to an exposure 0.948; natsector: wage bill matched to an exposure 0.948; detail industries by source {'nat4d': 346, 'nat3d': 19, 'nat4d, 2022 code': 12, 'nat3d, 2022 code': 1, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67
+OEWS 2023 W2: nat4d: wage bill matched to an exposure 0.948; nat3d: wage bill matched to an exposure 0.948; natsector: wage bill matched to an exposure 0.948; detail industries by source {'nat4d': 346, 'nat3d': 19, 'nat4d, 2022 code': 12, 'nat3d, 2022 code': 1, 'natsector': 12, 'none': 157}; dropped with VA <= 0: []; summary industries 67

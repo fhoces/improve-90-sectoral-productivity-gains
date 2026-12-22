@@ -1,0 +1,30 @@
+choice	options	chosen	why	page of the paper
+task-level gain	stated	0.30	printed	PDF p. 11
+adoption scenarios C	stated	0.23 and 0.40	printed	PDF p. 15
+rater of the exposure labels	human labels (tried first); GPT-4 ratings (tried after the human labels missed the printed 41 and 67)	both run: reading H (human) and reading G (GPT-4); G decides	the paper names no rater; human misses the printed 41 and 67, GPT-4 meets them; sibling papers say human; the project lead ruled on 21 December 2026 that the GPT-4 ratings decide	PDF p. 13
+occupation aggregation	W1 Eloundou occupation file; W2 task means, core 2, supplemental 1	W1 (H) and W1g (G)	frozen on the exposure gate (printed 41 and 67)	not stated
+automation index	A1 numeric mean; A2 share T4; A3 share T3 or T4; A5 numeric score counted at T3 and above	A5	reproduces Acemoglu's occupation file exactly (the paper follows Acemoglu's index) and gives 0.21 to 0.22 against the printed 22	PDF p. 13
+O*NET to SOC	first 7 characters, simple mean over O*NET codes	as stated	Acemoglu's package does the same	not stated
+OEWS year	May 2019, 2021, 2022, 2023	2023 (H), 2022 (G)	frozen on the exposure gate; H was 2021 before the correction of 2026-12-21 (rows on combined cells and on 2022 codes below), the rule is unchanged	not stated
+wage bill	TOT_EMP x A_MEAN; hourly x 2080 when no annual mean	as stated	the paper weights occupations by wage bill	PDF p. 13
+unlabelled occupations	dropped from the industry mean	dropped	about 5 percent of the wage bill (2021 to 2023 files) has no label	not stated
+industry level	OEWS nat4d; when a BEA detail industry has no nat4d cell: nat3d, then the 2022 code, then natsector	as stated	finest public cell with wages	not stated
+detail to summary	2017 detail value added (VAPRO) weights	as stated	the paper aggregates detailed industries by value added; detail value added exists only for 2017	PDF p. 13
+farms (111CA)	OEWS does not cover crop and animal production	natsector 11 cells (forestry, fishing, support)	no other public wage cell	not stated
+value added year	2022, 2023 (BEA Supply-Use, VAPRO)	2022 (H), 2023 (G)	frozen on the exposure gate	not stated
+sector set	K65 (drop government except federal enterprises, housing, other real estate); K66 (keep other real estate)	K66 (H), K65 (G)	frozen on the exposure gate; the paper says 66, the AEA edition 65	PDF p. 22
+BTOS question and periods	2024 wording 'producing goods or services', answer Yes, periods 202412 to 202419 (collection June 3 to September 22, 2024)	as stated	the paper's June to September 2024	PDF p. 16
+BTOS period mean	simple mean of the non-suppressed biweekly values	as stated	not stated	PDF p. 16
+sector rows of the survey	two-digit sectors; the row XX (firms active in several sectors)	XX left out	it belongs to no industry	not stated
+suppressed sectors	mining: 1 of 8 periods; management of companies: 2 of 8; agriculture and utilities: none	mining and management: mean of what is published; agriculture and utilities: imputed	paper imputes utilities and takes agriculture from the AI supplement (December to February 2024), scaled by the growth of adoption in the whole economy; the supplement was not fetched	PDF p. 16
+imputation rule	OLS of sector adoption on sector baseline exposure over the other sectors (unweighted), predicted value; bounds at the lowest and highest other-sector share	OLS prediction; bounds reported	the paper's words for utilities; ours for agriculture	PDF p. 16
+summary to BTOS sector	first two digits of the BEA code; 31 to 33, 44 to 45, 48 to 49 grouped; 4A0 with retail; federal enterprises with transportation	as stated	BTOS publishes NAICS sectors	not stated
+eta	sector share over the value-added-weighted mean over the kept set	as stated	footnote 16: the weighted mean of adoption equals C	PDF p. 16
+annualisation	compound rate of the aggregate ten-year gain; beside it: sector gains annualised then averaged; linear as a wrong variant	compound of the aggregate	fixed by Table 2's own rows before any build (low row = high row x 23/40 after compounding)	not stated; table note PDF p. 18
+imputation floor (added before any Table 2 number)	OLS prediction as is; floored at 0	floored at 0	the OLS predicts a negative share for agriculture (-0.03 under H, -0.02 under G); a share cannot be negative; the bounds run beside it	not stated
+combined OEWS cells (added 2026-12-21)	use cells such as 5220A1 (5221 and 5223), whose title names their industries; go to the 3-digit cell instead	used, with their whole wage bill	the industry's own cell exists; before the correction 63 of 390 detail industries took a 3-digit mean and three (among them commercial banks) pooled only part of their codes	not stated
+industry codes of the OEWS files of May 2022 and later (added 2026-12-21)	2017 codes only; 2022 codes through the Census concordance when the 2017 code has no cell	2022 codes	retail, publishing and broadcasting were recoded in 2022; before the correction 13 detail industries took the mean of their sector	not stated
+industries still at a sector mean (listed 2026-12-21)	10 farm industries, fishing, private households	sector mean (natsector)	OEWS has no 4-digit or 3-digit cell for them	not stated
+construction (listed 2026-12-21)	BEA splits construction by type of structure, OEWS by trade	all cells of NAICS 23 for each	no match between the two lists	not stated
+BEA detail industries with no NAICS code (listed 2026-12-21)	customs duties (in wholesale); federal electric utilities and other federal enterprises (in federal enterprises)	left out of their summary industry's mean, whose weight keeps them	no occupation data can be matched; 38.5, 6.6 and 0.7 billion dollars of 2017 value added	not stated
+task weights of the automation index (listed 2026-12-21)	equal; core tasks double (W2)	equal	Acemoglu's occupation file, reproduced exactly, uses equal weights	not stated

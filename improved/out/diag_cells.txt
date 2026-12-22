@@ -1,0 +1,36 @@
+Gap to the paper in percent, by cell of the grid (a5 automation, b baseline, g expanded; adoption 23 or 40 percent)
+rater  oews   va kept  a5_23  b_23  g_23  a5_40  b_40  g_40   six  four
+human  2019 2022  K65   -0.8 -11.5 -15.9   -0.6 -11.4 -15.6 False False
+human  2019 2022  K66   -0.9 -12.0 -16.4   -0.7 -12.0 -16.1 False False
+human  2019 2023  K65   -0.9 -11.4 -15.8   -0.7 -11.4 -15.6 False False
+human  2019 2023  K66   -1.0 -12.0 -16.4   -0.8 -11.9 -16.1 False False
+human  2021 2022  K65   -2.3 -12.0 -14.6   -2.0 -12.0 -14.4 False False
+human  2021 2022  K66   -2.3 -12.4 -15.1   -2.1 -12.4 -14.9 False False
+human  2021 2023  K65   -2.3 -12.0 -14.5   -2.1 -11.9 -14.3 False False
+human  2021 2023  K66   -2.4 -12.4 -15.1   -2.2 -12.4 -14.8 False False
+human  2022 2022  K65   -2.7 -12.1 -14.8   -2.5 -12.1 -14.5 False False
+human  2022 2022  K66   -2.9 -12.6 -15.2   -2.6 -12.5 -15.0 False False
+human  2022 2023  K65   -2.8 -12.1 -14.8   -2.6 -12.1 -14.5 False False
+human  2022 2023  K66   -2.9 -12.6 -15.2   -2.7 -12.5 -15.0 False False
+human  2023 2022  K65   -4.1 -12.3 -14.6   -3.9 -12.3 -14.4 False False
+human  2023 2022  K66   -4.2 -12.7 -15.1   -4.0 -12.7 -14.9 False False
+human  2023 2023  K65   -4.2 -12.3 -14.6   -4.0 -12.3 -14.4 False False
+human  2023 2023  K66   -4.3 -12.7 -15.1   -4.0 -12.7 -14.8 False False
+GPT-4  2019 2022  K65   -0.9  -4.1  -1.5   -0.7  -4.1  -1.5 False False
+GPT-4  2019 2022  K66   -1.0  -4.6  -1.8   -0.8  -4.6  -1.8 False False
+GPT-4  2019 2023  K65   -1.0  -4.1  -1.5   -0.8  -4.1  -1.5 False False
+GPT-4  2019 2023  K66   -1.0  -4.5  -1.8   -0.8  -4.6  -1.7 False False
+GPT-4  2021 2022  K65   -2.3   0.2   0.1   -2.1   0.1   0.1  True  True
+GPT-4  2021 2022  K66   -2.4  -0.4  -0.1   -2.2  -0.5  -0.1  True  True
+GPT-4  2021 2023  K65   -2.4   0.3   0.1   -2.2   0.2   0.1  True  True
+GPT-4  2021 2023  K66   -2.4  -0.3  -0.1   -2.2  -0.4  -0.1  True  True
+GPT-4  2022 2022  K65   -2.8  -0.6  -0.0   -2.6  -0.6   0.0  True  True
+GPT-4  2022 2022  K66   -2.9  -1.1  -0.2   -2.7  -1.2  -0.2  True  True
+GPT-4  2022 2023  K65   -2.9  -0.5  -0.0   -2.7  -0.6   0.0  True  True
+GPT-4  2022 2023  K66   -3.0  -1.1  -0.2   -2.8  -1.1  -0.2  True  True
+GPT-4  2023 2022  K65   -4.2   0.2   0.1   -4.0   0.1   0.1 False  True
+GPT-4  2023 2022  K66   -4.3  -0.3  -0.0   -4.0  -0.4  -0.0 False  True
+GPT-4  2023 2023  K65   -4.2   0.4   0.2   -4.0   0.3   0.2 False  True
+GPT-4  2023 2023  K66   -4.3  -0.2  -0.0   -4.1  -0.3   0.0 False  True
+GPT-4: all six within 4 percent in 8 of 16 cells; the four baseline and expanded cells in 12 of 16
+human: all six within 4 percent in 0 of 16 cells; the four baseline and expanded cells in 0 of 16
