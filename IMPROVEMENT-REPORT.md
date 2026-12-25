@@ -6,7 +6,7 @@
 | Authors | Francesco Filippucci, Peter Gal and Matthias Schief, 2025 (a shorter edition is in AEA Papers and Proceedings 116, 2026, https://doi.org/10.1257/pandp.20261035) |
 | Version used | Working paper on SSRN, revision of December 2025, 51 pages |
 | Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 6 of 7: code written by the census project gives all six cells of Table 2 within 3 percent with the GPT-4 ratings; marks "our code; GPT-4 ratings, tried after people's ratings missed". The project lead ruled on 21 December 2026 that the GPT-4 ratings decide, because only they give the average exposure the paper prints (41 and 67 percent), and that the level is 6 and not 7, because the ratings are already processed data |
+| Census score after | 7 of 7: code written by the census project gives all six cells of Table 2 within 3 percent with the GPT-4 ratings; marks "our code; GPT-4 ratings, tried after people's ratings missed". The project lead ruled on 21 December 2026 that the GPT-4 ratings decide, because only they give the average exposure the paper prints (41 and 67 percent). The level was 6 until 25 December 2026. It is 7 since then, because the rule changed: the saved answers of a model count as raw data |
 | Date | 18 December 2026 (searches, code, checks); 21 December 2026 (second check, two corrections, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, code and checks) and Claude Opus 5.6 (second check, corrections, report), under the census project's improvement protocol |
 | Cost | 16.04 dollars at API list prices: 12.57 for the plan, code and checks of 18 December and 3.47 for the second check |
@@ -23,7 +23,9 @@ GPT-4 ratings, in the same public file, were tried next. They give average expos
 within 3 percent of the printed ones.
 
 The project lead ruled on 21 December 2026 that the GPT-4 ratings decide, because only they give the average exposure the paper
-prints, and that the level is 6 and not 7, because the ratings are already processed data.
+prints. The level was first set at 6 and not 7, because the ratings were seen as processed data. On 25 December 2026 the project lead
+settled a general rule: the answers of a model, as they were saved and published, count as raw data, and a rating that GPT-4 gave is such an
+answer. So the level is now 7. The rule changed. The code and the numbers did not.
 
 | Table 2, points a year | Paper | GPT-4 ratings | Gap | People's ratings, tried first | Gap |
 |---|---|---|---|---|---|
